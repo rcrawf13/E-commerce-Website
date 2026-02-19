@@ -1,0 +1,19 @@
+nav {
+    display: flex;
+    height: 7dvh; width: 100%;
+    background-color: #EAEFEF;
+    /* border-radius: 15px; */
+    justify-content: center; align-items: center;
+}
+
+
+ul {
+    display: inline-flex;
+    list-style: none;
+    gap: 5rem;
+
+}
+
+li {
+    color: ;
+}

@@ -1,0 +1,8 @@
+#splashSec {
+    height: 100dvh; width:100dvw;
+    background-color: #97A87A;
+    display: flex; flex-direction: column;
+    gap: 3rem;
+    margin: 0%; padding: 0%;
+}
+
